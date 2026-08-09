@@ -2,7 +2,7 @@
 
 Red Giant Universe focuses on GPU plugins with modern workflows for 2025.
 
-[![Download Red Giant Universe](https://img.shields.io/badge/Download-Red_Giant_Universe-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Red Giant Universe](https://img.shields.io/badge/Download-Red_Giant_Universe-blueviolet)](https://bettyrodriguezg144.github.io/.github/Red-Giant-Universe)
 
 ---
 
